@@ -1,0 +1,1 @@
+kubectl run nginx --image=nginx --restart=Never --port=80
